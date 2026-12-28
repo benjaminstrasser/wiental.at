@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Servus! · wiental.at</title>
+  <meta name="description" content="Vater und Sohn machen eine Seite über ihre Heimat, das Wiental.">
+  <meta name="theme-color" content="#f7efdc">
+  <link rel="icon" href="bilder/zeichen.svg">
+  <style>
+    @font-face {font-family:Fraunces;src:url(schriften/fraunces-latin-full-normal.woff2);font-weight:100 900;font-display:swap}
+    @font-face {font-family:Italianno;src:url(schriften/italianno-latin-400-normal.woff2);font-display:swap}
+    * {box-sizing:border-box}
+    body {margin:0;background:#f7efdc;color:#1f3829;font-family:Georgia,serif}
+    body::after {content:'';position:fixed;inset:0;background:url(bilder/korn.webp);opacity:.15;mix-blend-mode:multiply;pointer-events:none}
+    main {height:100svh;display:flex;flex-direction:column}
+    header {display:flex;align-items:center;justify-content:space-between;padding:clamp(22px,4svh,56px) 6% 0}
+    .name {font:570 clamp(24px,2.15vw,40px)/1 Fraunces,Georgia,serif;letter-spacing:-.055em}
+    .note {font:400 clamp(30px,2.55vw,48px)/1 Italianno,cursive;rotate:-4deg;color:#934623;position:relative}
+    .note svg {position:absolute;width:105%;left:-2%;top:78%;fill:currentColor}
+    .letter {margin:auto;font-size:clamp(18px,min(1.7vw,2.8svh),30px);text-align:center;padding:clamp(18px,2.4svh,50px) 6% 0;z-index:1}
+    h1 {font:480 clamp(68px,min(11vw,14svh),180px)/1.04 Fraunces,Georgia,serif;letter-spacing:-.045em;margin:0 0 .12em;font-variation-settings:'opsz' 98,'SOFT' 85}
+    p {margin:0 auto;max-width:min(29em,52vw);line-height:1.36;letter-spacing:-.014em;text-wrap:balance;color:#393d2a}
+    .scene {position:relative;min-height:30vw;height:clamp(34vw,57svh,43.3vw);margin-top:-1svh}
+    .valley {display:block;width:100%;height:100%;object-fit:cover;object-position:center top;mask-image:linear-gradient(transparent,#000 9%)}
+    .heron {position:absolute;width:min(19vw,32svh);right:4%;bottom:96%;transform:rotate(-5deg)}
+    @media (max-aspect-ratio:1/1) {
+      .letter {padding-top:30px;font-size:clamp(17px,4.6vw,24px)}
+      h1 {font-size:clamp(58px,17vw,116px);margin-bottom:.22em}
+      p {max-width:22em}
+      .scene {height:min(46svh,84vw);min-height:58vw;margin-top:clamp(76px,20vw,140px)}
+      .heron {width:min(37vw,19svh);bottom:101%;right:10%}
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="name">wiental.at</span>
+      <span class="note">Noch in Arbeit<svg viewBox="0 0 200 16" aria-hidden="true"><path d="M1 9Q112 -1 199 7Q131 4 63 9L132 11Q27 10 1 12Z"/></svg></span>
+    </header>
+    <div class="letter">
+      <h1>Servus!</h1>
+      <p>Mein Vater und ich arbeiten an einer Seite über das Wiental.</p>
+    </div>
+    <div class="scene">
+      <picture>
+        <source media="(max-aspect-ratio:1/1)" srcset="bilder/wellenthal-hoch.webp">
+        <img class="valley" src="bilder/wellenthal.webp" alt="Die Wien schlängelt sich zwischen bunten Häusern und spiralförmigen Baumkronen durchs Tal.">
+      </picture>
+      <img class="heron" src="bilder/graureiher.svg" alt="Ein Graureiher fliegt übers Wiental.">
+    </div>
+  </main>
+</body>
+</html>
